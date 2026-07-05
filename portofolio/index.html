@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio modern interaktif untuk menampilkan profil, skill, project, dan kontak profesional."
+    />
+    <title>Dian dev | Modern Portfolio</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header" id="top">
+      <nav class="nav" aria-label="Navigasi utama">
+        <a class="brand" href="#home" aria-label="Kembali ke beranda">
+          <span class="brand-mark">D</span>
+          <span class="brand-text">DIAN.DEV</span>
+        </a>
+
+        <button class="icon-button menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" data-nav-links>
+          <a href="#home">Home</a>
+          <a href="#about">Tentang</a>
+          <a href="#skills">Skill</a>
+          <a href="#projects">Project</a>
+          <a href="#contact">Kontak</a>
+        </div>
+
+        <button class="icon-button theme-toggle" type="button" aria-label="Ganti tema" title="Ganti tema">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12Z" />
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Frontend Developer / UI Engineer</p>
+          <h1>Portfolio dianzz Web Developer</h1>
+          <p class="hero-copy">
+            Halo, saya Kris Dian, seorang web developer pemula yang bersemangat untuk belajar dan berkarya di
+            dunia pengembangan web. Saya memiliki minat yang besar dalam menciptakan antarmuka pengguna yang
+              menarik dan fungsional.
+          </p>
+
+          <div class="hero-actions" aria-label="Aksi utama">
+            <a class="btn primary" href="#projects">
+              <span>Lihat Project</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14m-6-6 6 6-6 6" />
+              </svg>
+            </a>
+            <a class="btn ghost" href="#contact">Hire Me</a>
+          </div>
+
+          <div class="hero-meta" aria-label="Ringkasan portfolio">
+            <div>
+              <strong>3+</strong>
+              <span>Tahun belajar & berkarya</span>
+            </div>
+            <div>
+              <strong>24</strong>
+              <span>Project UI selesai</span>
+            </div>
+            <div>
+              <strong>98%</strong>
+              <span>Fokus performa</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Preview profil">
+          <div class="profile-orbit" aria-hidden="true">
+            <span style="--i: 0">HTML</span>
+            <span style="--i: 1">CSS</span>
+            <span style="--i: 2">JS</span>
+            <span style="--i: 3">UI</span>
+          </div>
+          <div class="profile-card">
+            <img
+              src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=80"
+              alt="Meja kerja developer dengan laptop dan kode"
+            />
+            <div class="availability">
+              <span></span>
+              Available for work
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section ticker" aria-label="Teknologi yang digunakan">
+        <div class="ticker-track">
+          <span>Responsive Design</span>
+          <span>Clean Code</span>
+          <span>Micro Interaction</span>
+          <span>Landing Page</span>
+          <span>Dashboard UI</span>
+          <span>Performance</span>
+          <span>Responsive Design</span>
+          <span>Clean Code</span>
+          <span>Micro Interaction</span>
+          <span>Landing Page</span>
+          <span>Dashboard UI</span>
+          <span>Performance</span>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Tentang Saya</p>
+          <h2>Mendesain antarmuka yang terasa hidup, jelas, dan mudah dipakai.</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-panel reveal">
+            <h3>Profil Singkat</h3>
+            <p>
+              haloo perkenalkan saya kris dian, seorang web developer pemula yang masi sangat muda 
+              dan baru belajar di dunia web developer, saya sangat menyukai dunia web developer karena saya
+              ingin menjadi seorang web developer yang handal dan profesional, saya juga sangat menyukai dunia
+              desain UI/UX karena saya ingin menjadi seorang web developer yang handal dan profesional
+            </p>
+          </article>
+
+          <div class="timeline reveal" aria-label="Perjalanan karier">
+            <div class="timeline-item">
+              <time>2024</time>
+              <strong>Mulai mengetahui dunia web development</strong>
+              <span>mempelajari sedikit tyentang html</span>
+            </div>
+            <div class="timeline-item">
+              <time>2025</time>
+              <strong>Mulai berani membuat project</strong>
+              <span>membuat project sederhana dengan HTML, CSS</span>
+            </div>
+            <div class="timeline-item">
+              <time>2026</time>
+              <strong>suda memahami tentang web development</strong>
+              <span> suda membuat beberapa project sederhana tetapi suda sedikit komplex</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills" id="skills">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skill Utama</p>
+          <h2>Toolbox untuk membangun website yang cepat dan menarik.</h2>
+        </div>
+
+        <div class="skill-layout">
+          <div class="skill-radar reveal" aria-label="Level skill">
+            <div class="radar-ring"></div>
+            <div class="radar-ring"></div>
+            <div class="radar-ring"></div>
+            <div class="radar-core">Frontend</div>
+          </div>
+
+          <div class="skill-list reveal">
+            <div class="skill-item">
+              <div>
+                <strong>HTML Semantik</strong>
+                <span>Struktur bersih, SEO friendly, mudah dibaca.</span>
+              </div>
+              <meter min="0" max="100" value="85">85%</meter>
+            </div>
+            <div class="skill-item">
+              <div>
+                <strong>CSS Modern</strong>
+                <span>Grid, flexbox, animasi, responsive layout.</span>
+              </div>
+              <meter min="0" max="100" value="70">70%</meter>
+            </div>
+            <div class="skill-item">
+              <div>
+                <strong>JavaScript</strong>
+                <span>DOM, event, validasi form, interaksi UI.</span>
+              </div>
+              <meter min="0" max="100" value="84">84%</meter>
+            </div>
+            <div class="skill-item">
+              <div>
+                <strong>UI Polish</strong>
+                <span>Detail kecil seperti hover, reveal, dan tema.</span>
+              </div>
+              <meter min="0" max="100" value="76">76%</meter>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section projects" id="projects">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Featured Work</p>
+          <h2>Beberapa project pilihan dengan gaya visual berbeda.</h2>
+        </div>
+
+        <div class="project-controls reveal" aria-label="Filter project">
+          <button class="filter-button active" type="button" data-filter="all">Semua</button>
+          <button class="filter-button" type="button" data-filter="web">Website</button>
+          <button class="filter-button" type="button" data-filter="dashboard">Dashboard</button>
+          <button class="filter-button" type="button" data-filter="app">App</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal" data-category="web">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80"
+              alt="Workspace coding untuk project website"
+            />
+            <div class="project-body">
+              <span>Website</span>
+              <h3>Nova Agency</h3>
+              <p>Landing page agency dengan animasi halus, CTA kuat, dan layout responsif.</p>
+              <a href="#contact" aria-label="Bahas project Nova Agency">Bahas Project</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="dashboard">
+            <img
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80"
+              alt="Dashboard analytics di layar laptop"
+            />
+            <div class="project-body">
+              <span>Dashboard</span>
+              <h3>MetricFlow</h3>
+              <p>Dashboard data dengan kartu statistik, grafik visual, dan navigasi cepat.</p>
+              <a href="#contact" aria-label="Bahas project MetricFlow">Bahas Project</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="app">
+            <img
+              src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=80"
+              alt="Aplikasi mobile di smartphone"
+            />
+            <div class="project-body">
+              <span>App</span>
+              <h3>Taskly Mobile</h3>
+              <p>Konsep aplikasi produktivitas dengan tampilan bersih dan interaksi ringan.</p>
+              <a href="#contact" aria-label="Bahas project Taskly Mobile">Bahas Project</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Kontak</p>
+          <h2>Punya ide website? Mari buat jadi nyata.</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <a href="mailto:hello@dian.dev">
+              <span>Email</span>
+              @dian.dev
+            </a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">
+              <span>LinkedIn</span>
+              linkedin.com/in/diandev
+            </a>
+            <a href="https://github.com" target="_blank" rel="noreferrer">
+              <span>GitHub</span>
+              github.com/dianprogramer 
+            </a>
+          </div>
+
+          <form class="contact-form reveal" novalidate>
+            <label>
+              Nama
+              <input type="text" name="name" placeholder="Nama kamu" autocomplete="name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="nama@email.com" autocomplete="email" required />
+            </label>
+            <label>
+              Pesan
+              <textarea name="message" rows="5" placeholder="Ceritakan project kamu..." required></textarea>
+            </label>
+            <button class="btn primary" type="submit">
+              <span>Kirim Pesan</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m22 2-7 20-4-9-9-4 20-7Z" />
+                <path d="M22 2 11 13" />
+              </svg>
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <button class="back-to-top" type="button" aria-label="Kembali ke atas" title="Kembali ke atas">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 19V5m-7 7 7-7 7 7" />
+      </svg>
+    </button>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
